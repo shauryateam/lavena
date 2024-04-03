@@ -23,6 +23,7 @@ MUSIC_BOT_NAME = getenv("MUSIC_BOT_NAME", "Riruru Music")
 OWNER_ID = int(getenv("OWNER_ID", "5730814680"))
 
 UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/shauryateam/lavena")
+
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 
 GIT_TOKEN = getenv("GIT_TOKEN", "" )
