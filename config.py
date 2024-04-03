@@ -16,13 +16,13 @@ MONGO_DB_URI = getenv("MONGO_DB_URI")
 
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", "300"))
 
-LOG_GROUP_ID = int(getenv("LOG_GROUP_ID", "-1001954218150"))
+LOG_GROUP_ID = int(getenv("LOG_GROUP_ID", "-1002091728147"))
 
 MUSIC_BOT_NAME = getenv("MUSIC_BOT_NAME", "Riruru Music")
 
-OWNER_ID = int(getenv("OWNER_ID", "5980177243"))
+OWNER_ID = int(getenv("OWNER_ID", "5730814680"))
 
-UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/TheRiruru/Riruru")
+UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/shauryateam/lavena")
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 
 GIT_TOKEN = getenv("GIT_TOKEN", "" )
