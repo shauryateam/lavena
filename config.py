@@ -24,7 +24,7 @@ LOG_GROUP_ID = -1002091728147
 
 OWNER_ID = 5730814680
 
-UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/ShauryaTeam/Levena")
+UPSTREAM_REPO = "https://github.com/ShauryaTeam/Levena",
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 
 GIT_TOKEN = getenv("GIT_TOKEN", "cutepagal")
