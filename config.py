@@ -7,21 +7,22 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-API_ID = int(getenv("API_ID", "cutepagal"))
-API_HASH = getenv("API_HASH", "cutepagal")
+API_ID = 25161939
+API_HASH = "286938a24896ad6063dbe8c0bfaad607"
 
-BOT_TOKEN = getenv("BOT_TOKEN")
+BOT_TOKEN = "7001992976:AAFI-LTzvA3M4KSPQhd1VE27COmc_ONaQc4"
 
-MONGO_DB_URI = getenv("MONGO_DB_URI")
+MONGO_DB_URI = "mongodb+srv://Kivimusic:Kivimusic@kivi.ncxpnzh.mongodb.net/?retryWrites=true&w=majority"
+
 DB_NAME = getenv("DB_NAME", "RiruruMusic")
 
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", "100"))
 
 SONG_DOWNLOAD_DURATION = int(getenv("SONG_DOWNLOAD_DURATION_LIMIT", "60"))
 
-LOG_GROUP_ID = int(getenv("LOG_GROUP_ID", ))
+LOG_GROUP_ID = -1002091728147
 
-OWNER_ID = int(getenv("OWNER_ID", "5980177243"))
+OWNER_ID = 5730814680
 
 UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/ShauryaTeam/Levena")
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
@@ -63,7 +64,7 @@ CLEANMODE_DELETE_MINS = int(getenv("CLEANMODE_MINS", "13"))
 TG_AUDIO_FILESIZE_LIMIT = int(getenv("TG_AUDIO_FILESIZE_LIMIT", "104857600"))
 TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", "1073741824"))
 
-STRING1 = getenv("STRING_SESSION", None)
+STRING1 = "BQGnYxwAVTyLDzk3V4C-SPb6IpIFAHN0rw-E4qCzFiKwrDqJ_mlH9qFie7DRUoZxy3a1BzgLjzhZn4o_C8oaI1Cq-Go4JIjRDvaL6G9x5zJYFGnR33TLntXV5ys_po6l4uFqUEwLxcQLUitGx7XZB_h0chSc4wBQq7PYE7-HzPCnxZkjl5aRCNHv3j8YSvQZEtFbfCADJJwEVU8FQMB-P1cBjHLdV1q2S89JYevh0__s7sWX5DZpNA49EpW4jHjvt_bOQYSrnX9b3UALCIqcBJIpzIh2hT4MqmQgIXCnFbQGmzhIzbsa4DA92aUboTGqtWAXy9ArIj9o-utRQjQMgrIXYvApwgAAAAGouwz2AA"
 STRING2 = getenv("STRING_SESSION2", None)
 STRING3 = getenv("STRING_SESSION3", None)
 STRING4 = getenv("STRING_SESSION4", None)
@@ -72,7 +73,7 @@ STRING5 = getenv("STRING_SESSION5", None)
 BANNED_USERS = filters.user()
 YTDOWNLOADER = 1
 LOG = 2
-DEV = 6677260209
+DEV = 5730814680
 LOG_FILE_NAME = "AltLogs.txt"
 
 adminlist = {}
